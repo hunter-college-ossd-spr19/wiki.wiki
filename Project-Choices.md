@@ -6,12 +6,12 @@ LibreOffice Ramela
 
 Sahana Eden - Eriberto
 
-DOxygen - yizongk
+DOxygen
 
-Empathy
+Empathy - Roy
 
 ITK
 
-Facebook Folly  - Andrey
+Facebook Folly  - Andrey, Sue, Eli, John
 
 Gnome Accessibility Tookit

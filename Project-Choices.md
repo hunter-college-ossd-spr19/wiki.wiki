@@ -2,7 +2,7 @@ Quantum GIS
 
 Epiphany
 
-LibreOffice - Francis, Ramela
+LibreOffice Ramela
 
 Sahana Eden - Eriberto
 
@@ -12,6 +12,6 @@ Empathy
 
 ITK
 
-Facebook Folly  - Andrey, Sue
+Facebook Folly  - Andrey, Sue, Eli
 
 Gnome Accessibility Tookit

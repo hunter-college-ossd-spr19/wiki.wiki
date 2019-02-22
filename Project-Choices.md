@@ -12,6 +12,6 @@ Empathy- Jessica, Sunny, John
 
 ITK - Daniel, Nydia
 
-Facebook Folly  - Andrey, Sue, Eli
+Facebook Folly  - Andrey, Sue, Eli, Kamal
 
 Gnome Accessibility Tookit - Kamal Chhetri

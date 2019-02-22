@@ -4,9 +4,9 @@ Epiphany
 
 LibreOffice - Francis, Ramela, Hasan
 
-Sahana Eden - Eriberto
+Sahana Eden - Eriberto, Svetleen
 
-DOxygen - Michael, yizongk
+DOxygen - Michael
 
 Empathy - Roy
 

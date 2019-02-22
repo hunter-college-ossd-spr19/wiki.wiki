@@ -6,11 +6,11 @@ LibreOffice - Francis, Ramela, Hasan
 
 Sahana Eden - Eriberto, Svetleen, Roy, Shane
 
-DOxygen - Michael, yizongk, Emma
+DOxygen - Michael, yizongk
 
-Empathy- Jessica
+Empathy- Jessica, Daniel
 
-ITK - Daniel
+ITK -
 
 Facebook Folly  - Andrey, Sue, Eli, John
 

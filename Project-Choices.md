@@ -14,4 +14,4 @@ ITK - Daniel, Nydia
 
 Facebook Folly  - Andrey, Sue, Eli, Kamal
 
-Gnome Accessibility Tookit - Kamal Chhetri
+Gnome Accessibility Tookit

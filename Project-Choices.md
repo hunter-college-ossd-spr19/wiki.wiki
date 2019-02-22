@@ -4,7 +4,7 @@ Epiphany
 
 LibreOffice
 
-Sahana Eden
+Sahana Eden - Eriberto
 
 DOxygen
 
@@ -12,6 +12,6 @@ Empathy
 
 ITK
 
-Facebook Folly - Eli
+Facebook Folly
 
 Gnome Accessibility Tookit

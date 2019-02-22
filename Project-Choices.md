@@ -12,6 +12,6 @@ Empathy
 
 ITK
 
-Facebook Folly  - Andrey, Sue, Eli
+Facebook Folly  - Andrey, Sue, Eli, John
 
 Gnome Accessibility Tookit

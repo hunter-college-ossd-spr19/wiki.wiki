@@ -4,11 +4,11 @@ Epiphany
 
 LibreOffice - Francis, Ramela, Hasan
 
-Sahana Eden - Eriberto, Svetleen
+Sahana Eden - Eriberto, Svetleen, Roy
 
 DOxygen - Michael, yizongk
 
-Empathy - Roy
+Empathy
 
 ITK - Daniel
 

@@ -2,7 +2,7 @@ Quantum GIS
 
 Epiphany
 
-LibreOffice Ramela
+LibreOffice - Francis, Ramela
 
 Sahana Eden - Eriberto
 

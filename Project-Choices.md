@@ -12,6 +12,6 @@ Empathy
 
 ITK
 
-Facebook Folly  - Andrey
+Facebook Folly  - Andrey, John
 
 Gnome Accessibility Tookit

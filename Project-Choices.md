@@ -10,7 +10,7 @@ DOxygen - Michael, yizongk, Emma
 
 Empathy- Jessica, Sunny, John
 
-ITK - Daniel
+ITK - Daniel, Nydia
 
 Facebook Folly  - Andrey, Sue, Eli
 

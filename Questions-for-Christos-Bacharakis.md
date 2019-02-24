@@ -7,6 +7,7 @@ Read the other questions. If you vote in favor of a question that is already in 
 
 I started the table with a question as an example.
 
-|   Question                            |  Rank      |                              
+|   Question                            |  Rank      |
 |:---|----:|
 | Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  2 |
+| What were your first contributions to open source projects (and what were the projects)?   |  1 |

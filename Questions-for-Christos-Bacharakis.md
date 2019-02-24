@@ -9,4 +9,4 @@ I started the table with a question as an example.
 
 |   Question                            |  Rank      |                              
 |:---|----:|
-| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  1 |
+| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  2 |

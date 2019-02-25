@@ -7,4 +7,4 @@ OSNY-App
 
 OSNY-App nCarol595
 
-(freeCodeCamp)[https://github.com/freeCodeCamp/freeCodeCamp] johncgenere
+freeCodeCamp johncgenere

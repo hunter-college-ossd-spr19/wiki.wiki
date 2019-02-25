@@ -12,3 +12,5 @@ I started the table with a question as an example.
 | Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  3 |
 | What were your first contributions to open source projects (and what were the projects)?   |  1 |
 | What was the most challenging contribution you have made to an open source project?        |  1 |
+| Are you hiring?                                                                            |  1 |
+| What advice can you give to beginners who are new to open source?                          |  1 |

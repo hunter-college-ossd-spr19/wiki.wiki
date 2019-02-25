@@ -24,6 +24,4 @@
 | Undid-Iridium     | https://hunter-college-ossd-spr19.github.io/Undid-Iridium-weekly/     | https://github.com/hunter-college-ossd-spr19/Undid-Iridium-weekly/     |
 | yizongk           | https://hunter-college-ossd-spr19.github.io/yizongk-weekly/           | https://github.com/hunter-college-ossd-spr19/yizongk-weekly/           |
 
-**NOTE #1:** The blog site for gsvetleen does not work (check https://hunter-college-ossd-spr19.github.io/gsvetleen-weekly/)
-
-**NOTE #2:** The blog belonging to vioelsdm is empty (check https://hunter-college-ossd-spr19.github.io/vioelsdm-weekly/)
+**NOTE:** The blog belonging to vioelsdm is empty (check https://hunter-college-ossd-spr19.github.io/vioelsdm-weekly/)

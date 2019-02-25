@@ -10,6 +10,7 @@
 | Eli10             | https://hunter-college-ossd-spr19.github.io/Eli10-weekly/             | https://github.com/hunter-college-ossd-spr19/Eli10-weekly/             |
 | emmacromeo        | https://hunter-college-ossd-spr19.github.io/emmacromeo-weekly/        | https://github.com/hunter-college-ossd-spr19/emmacromeo-weekly/        |
 | f0cus10           | https://hunter-college-ossd-spr19.github.io/f0cus10-weekly/           | https://github.com/hunter-college-ossd-spr19/f0cus10-weekly/           |
+| gsvetleen         | https://hunter-college-ossd-spr19.github.io/gsvetleen-weekly/         | https://github.com/hunter-college-ossd-spr19/gsvetleen-weekly/         |
 | gutierrezjdr      | https://hunter-college-ossd-spr19.github.io/gutierrezjdr-weekly/      | https://github.com/hunter-college-ossd-spr19/gutierrezjdr-weekly/      |
 | HasanAbdullah31   | https://hunter-college-ossd-spr19.github.io/HasanAbdullah31-weekly/   | https://github.com/hunter-college-ossd-spr19/HasanAbdullah31-weekly/   |
 | jch8ri            | https://hunter-college-ossd-spr19.github.io/jch8ri-weekly/            | https://github.com/hunter-college-ossd-spr19/jch8ri-weekly/            |
@@ -22,3 +23,7 @@
 | stonemoore2       | https://hunter-college-ossd-spr19.github.io/stonemoore2-weekly/       | https://github.com/hunter-college-ossd-spr19/stonemoore2-weekly/       |
 | Undid-Iridium     | https://hunter-college-ossd-spr19.github.io/Undid-Iridium-weekly/     | https://github.com/hunter-college-ossd-spr19/Undid-Iridium-weekly/     |
 | yizongk           | https://hunter-college-ossd-spr19.github.io/yizongk-weekly/           | https://github.com/hunter-college-ossd-spr19/yizongk-weekly/           |
+
+**NOTE #1:** The blog site for gsvetleen does not work (check https://hunter-college-ossd-spr19.github.io/gsvetleen-weekly/)
+
+**NOTE #2:** The blog belonging to vioelsdm is empty (check https://hunter-college-ossd-spr19.github.io/vioelsdm-weekly/)

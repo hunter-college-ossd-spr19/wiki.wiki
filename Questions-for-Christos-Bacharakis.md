@@ -9,6 +9,6 @@ I started the table with a question as an example.
 
 |   Question                            |  Rank      |
 |:---|----:|
-| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  2 |
+| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  3 |
 | What were your first contributions to open source projects (and what were the projects)?   |  1 |
 | What was the most challenging contribution you have made to an open source project?        |  1 |

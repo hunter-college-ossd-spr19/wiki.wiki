@@ -5,7 +5,7 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 OSNY-App nCarol595, mxmsunny, Undid-Iridium
 
-freeCodeCamp johncgenere, HasanAbdullah31
+[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31
 
 [Nextcloud Server](https://github.com/nextcloud/server) codesue
 

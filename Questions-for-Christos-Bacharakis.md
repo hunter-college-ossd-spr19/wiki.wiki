@@ -9,10 +9,11 @@ I started the table with a question as an example.
 
 |   Question                            |  Rank      |
 |:---|----:|
-| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  3 |
+| Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  4 |
 | What advice can you give to beginners who are new to open source?                          |  2 |
 | What was the most challenging contribution you have made to an open source project?        |  2 |
 | Are you hiring?                                                                            |  2 |
 | What were your first contributions to open source projects (and what were the projects)?   |  1 |
 | What was the spark that got you into the open source community?                            |  1 |
+| As new developers, what type of open source projects should we consider contributing to?   |  1 |
 | Can you describe more about what the earthquake detection tool is and the story behind how it was developed? |1|  

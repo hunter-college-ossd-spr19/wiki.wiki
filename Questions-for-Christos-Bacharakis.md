@@ -14,3 +14,4 @@ I started the table with a question as an example.
 | What was the most challenging contribution you have made to an open source project?        |  1 |
 | Are you hiring?                                                                            |  1 |
 | What advice can you give to beginners who are new to open source?                          |  1 |
+| What was the spark that got you into the open source community?                            |  1 |

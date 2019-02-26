@@ -16,4 +16,5 @@ I started the table with a question as an example.
 | What were your first contributions to open source projects (and what were the projects)?   |  1 |
 | What was the spark that got you into the open source community?                            |  1 |
 | As new developers, what type of open source projects should we consider contributing to?   |  1 |
-| Can you describe more about what the earthquake detection tool is and the story behind how it was developed? |1|  
+| Can you describe more about what the earthquake detection tool is and the story behind how it was developed? |1|
+| What are some ways you've found to motivate others to contribute to open source, or just in general? |  1 |

@@ -19,3 +19,4 @@ I started the table with a question as an example.
 | Can you describe more about what the earthquake detection tool is and the story behind how it was developed? |1|
 | What are some ways you've found to motivate others to contribute to open source, or just in general? |  1 |
 | What open source contributors/advocates inspire you? |  1 |
+| What is Mozilla to you (personally)?                                                       |  1 |

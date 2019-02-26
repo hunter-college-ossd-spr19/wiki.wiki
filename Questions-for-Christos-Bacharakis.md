@@ -20,3 +20,4 @@ I started the table with a question as an example.
 | What are some ways you've found to motivate others to contribute to open source, or just in general? |  1 |
 | What open source contributors/advocates inspire you? |  1 |
 | What is Mozilla to you (personally)?                                                       |  1 |
+| How did you get involved with the Fedora Project, and have you stayed an active member of that open source community during your time at Mozilla? |  1 |

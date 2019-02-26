@@ -10,7 +10,7 @@ I started the table with a question as an example.
 |   Question                            |  Rank      |
 |:---|----:|
 | Do you think there are projects in Mozilla that beginners can contribute to fairly easily? |  4 |
-| What advice can you give to beginners who are new to open source?                          |  2 |
+| What advice can you give to beginners who are new to open source?                          |  3 |
 | What was the most challenging contribution you have made to an open source project?        |  2 |
 | Are you hiring?                                                                            |  2 |
 | What were your first contributions to open source projects (and what were the projects)?   |  1 |
@@ -18,3 +18,4 @@ I started the table with a question as an example.
 | As new developers, what type of open source projects should we consider contributing to?   |  1 |
 | Can you describe more about what the earthquake detection tool is and the story behind how it was developed? |1|
 | What are some ways you've found to motivate others to contribute to open source, or just in general? |  1 |
+| What open source contributors/advocates inspire you? |  1 |

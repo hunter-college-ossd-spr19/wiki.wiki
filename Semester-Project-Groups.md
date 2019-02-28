@@ -7,7 +7,7 @@ OSNY-App nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnau
 
 [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31
 
-[Nextcloud Server](https://github.com/nextcloud/server) codesue
+[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19
 
 [cuberite](https://github.com/cuberite/cuberite)
 
@@ -18,7 +18,5 @@ OSNY-App nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnau
 [Toast Calender](https://github.com/nhnent/tui.calendar) Eli10
 
 [Godot](https://github.com/godotengine/godot) ejguzm19
-
-[TensorFlow](https://github.com/tensorflow/tensorflow) ejguzm19
 
 [Microsoft AirSim](https://github.com/Microsoft/AirSim) ejguzm19

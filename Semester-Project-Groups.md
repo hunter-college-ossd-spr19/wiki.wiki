@@ -20,3 +20,7 @@ OSNY-App nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnau
 [Godot](https://github.com/godotengine/godot) ejguzm19
 
 [Microsoft AirSim](https://github.com/Microsoft/AirSim) ejguzm19
+
+[Common Voice](https://github.com/mozilla/voice-web) codesue
+
+[Blockly](https://github.com/google/blockly) codesue

@@ -17,4 +17,11 @@ OSNY-App nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnau
 
 [Toast Calender](https://github.com/nhnent/tui.calendar) Eli10
 
+[Godot]
+(https://github.com/godotengine/godot) ejguzm19
 
+[Tensorflow]
+(https://github.com/tensorflow/tensorflow) ejguzm19
+
+[AirSim]
+(https://github.com/Microsoft/AirSim)

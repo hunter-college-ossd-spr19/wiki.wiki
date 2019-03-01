@@ -24,3 +24,5 @@ Start a line with the name of the project, and follow it with your **GitHub user
 [Common Voice](https://github.com/mozilla/voice-web) codesue
 
 [Blockly](https://github.com/google/blockly) codesue
+
+[Apache Cassandra](https://github.com/apache/cassandra) Shane-Lester99

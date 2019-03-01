@@ -3,7 +3,7 @@
 Use this page to enter your choice of project to work on for the rest of the semester.
 Start a line with the name of the project, and follow it with your **GitHub username** (not your real name).
 
-**OSNY-App** nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnauth11
+**OSNY-App** nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnauth11,gutierrezjdr
 
 [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31
 

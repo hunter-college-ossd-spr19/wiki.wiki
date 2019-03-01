@@ -11,11 +11,11 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [cuberite](https://github.com/cuberite/cuberite)
 
-[iNaturalist](https://github.com/inaturalist/inaturalist)  Eli10
+[Oppia](https://github.com/oppia/oppia) eli10
 
-[Pokemon Battle Simulator](https://github.com/Zarel/Pokemon-Showdown) Eli10
+[HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10
 
-[Toast Calender](https://github.com/nhnent/tui.calendar) Eli10
+[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10
 
 [Godot](https://github.com/godotengine/godot) ejguzm19
 

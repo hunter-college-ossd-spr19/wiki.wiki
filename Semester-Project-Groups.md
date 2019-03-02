@@ -15,13 +15,11 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10
 
-[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10
+[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10, codesue
 
 [Godot](https://github.com/godotengine/godot) ejguzm19
 
-[Microsoft AirSim](https://github.com/Microsoft/AirSim) ejguzm19
-
-[Common Voice](https://github.com/mozilla/voice-web) codesue
+[Microsoft AirSim](https://github.com/Microsoft/AirSim) ejguzm19 
 
 [Blockly](https://github.com/google/blockly) codesue
 

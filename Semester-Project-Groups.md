@@ -27,4 +27,4 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [Julia](https://github.com/JuliaLang/julia) msats5
 
-[mlpack](https://github.com/mlpack/mlpack) msats5
+[mlpack](https://github.com/mlpack/mlpack) msats5, emmacromeo

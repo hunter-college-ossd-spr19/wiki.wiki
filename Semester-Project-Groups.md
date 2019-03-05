@@ -21,6 +21,6 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [Microsoft AirSim](https://github.com/Microsoft/AirSim) ejguzm19 
 
-[Blockly](https://github.com/google/blockly) codesue
+[Blockly](https://github.com/google/blockly) codesue, emmacromeo
 
 [Apache Cassandra](https://github.com/apache/cassandra) Shane-Lester99

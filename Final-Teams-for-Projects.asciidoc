@@ -1,8 +1,8 @@
-**OSNY-App-Team1(API)** nCarol595, yizongk,  gutierrezjdr, gsvetleen
+**OSNY-App-Team1(API)** yizongk,  gutierrezjdr, gsvetleen
 
 **OSNY-App-Team2(local)** mxmsunny, Undid-Iridium,  Chocolate-Spaghet, rramnauth11
 
-[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36
+[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36, nCarol595
 
 [Nextcloud Server](https://github.com/nextcloud/server) codesue, f0cus10, ejguzm19,  stonemoore2
 

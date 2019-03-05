@@ -9,4 +9,4 @@
 
 [Apache Cassandra](https://github.com/apache/cassandra) eli10, Shane-Lester99, vioelsdm
 
-[mlpack](https://github.com/mlpack/mlpack) msats5, emmacromeo, jch8ri
+[julia](https://github.com/JuliaLang/julia.git) msats5, emmacromeo, jch8ri

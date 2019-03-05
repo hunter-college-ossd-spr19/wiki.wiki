@@ -4,7 +4,7 @@
 
 [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36
 
-[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19,  stonemoore2
+[Nextcloud Server](https://github.com/nextcloud/server) codesue, f0cus10, ejguzm19,  stonemoore2
 
 
 [Apache Cassandra](https://github.com/apache/cassandra) eli10, Shane-Lester99, vioelsdm

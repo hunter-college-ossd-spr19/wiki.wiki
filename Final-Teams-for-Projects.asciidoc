@@ -1,0 +1,12 @@
+**OSNY-App-Team1(API)** nCarol595, yizongk,  gutierrezjdr, gsvetleen
+
+**OSNY-App-Team2(local)** mxmsunny, Undid-Iridium,  Chocolate-Spaghet, rramnauth11
+
+[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36
+
+[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19,  stonemoore2
+
+
+[Apache Cassandra](https://github.com/apache/cassandra) eli10, Shane-Lester99, vioelsdm
+
+[mlpack](https://github.com/mlpack/mlpack) msats5, emmacromeo, jch8ri

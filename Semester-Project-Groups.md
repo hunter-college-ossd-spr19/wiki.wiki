@@ -13,9 +13,9 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [Oppia](https://github.com/oppia/oppia) eli10
 
-[HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10
+[HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10, f0cus10
 
-[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10, codesue
+[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10, codesue, f0cus10
 
 [Godot](https://github.com/godotengine/godot) ejguzm19
 

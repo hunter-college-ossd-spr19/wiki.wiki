@@ -3,11 +3,11 @@
 Use this page to enter your choice of project to work on for the rest of the semester.
 Start a line with the name of the project, and follow it with your **GitHub username** (not your real name).
 
-**OSNY-App** nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnauth11, gutierrezjdr, emmacromeo, gsvetleen
+**OSNY-App** nCarol595, mxmsunny, Undid-Iridium, yizongk, Chocolate-Spaghet, rramnauth11, gutierrezjdr, emmacromeo, gsvetleen, daniesegarra36
 
-[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31
+[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36
 
-[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19
+[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19, daniesegarra36
 
 [cuberite](https://github.com/cuberite/cuberite)
 

@@ -24,3 +24,7 @@ Start a line with the name of the project, and follow it with your **GitHub user
 [Blockly](https://github.com/google/blockly) codesue, emmacromeo
 
 [Apache Cassandra](https://github.com/apache/cassandra) Shane-Lester99
+
+[Julia](https://github.com/JuliaLang/julia) msats5
+
+[mlpack](https://github.com/mlpack/mlpack) msats5

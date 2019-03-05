@@ -9,8 +9,6 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19, daniesegarra36, stonemoore2
 
-[cuberite](https://github.com/cuberite/cuberite)
-
 [Oppia](https://github.com/oppia/oppia) eli10
 
 [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10, f0cus10

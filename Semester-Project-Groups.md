@@ -7,7 +7,7 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36
 
-[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19, daniesegarra36
+[Nextcloud Server](https://github.com/nextcloud/server) codesue, ejguzm19, daniesegarra36, stonemoore2
 
 [cuberite](https://github.com/cuberite/cuberite)
 
@@ -15,7 +15,7 @@ Start a line with the name of the project, and follow it with your **GitHub user
 
 [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend) eli10, f0cus10
 
-[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10, codesue, f0cus10
+[Mozilla Web-Voice](https://github.com/mozilla/voice-web) eli10, codesue, f0cus10, stonemoore2
 
 [Godot](https://github.com/godotengine/godot) ejguzm19
 

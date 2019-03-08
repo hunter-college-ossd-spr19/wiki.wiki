@@ -1,4 +1,4 @@
-**OSNY-App-Team1(API)** yizongk,  gutierrezjdr, gsvetleen
+**OSNY-App-Team1(API)** yizongk,  gutierrezjdr
 
 **OSNY-App-Team2(local)** mxmsunny, Undid-Iridium,  Chocolate-Spaghet, rramnauth11
 
@@ -7,6 +7,6 @@ https://github.com/freeCodeCamp/freeCodeCamp[freeCodeCamp]johncgenere, HasanAbdu
 https://github.com/nextcloud/server[Nextcloud Server] codesue, f0cus10, ejguzm19,  stonemoore2
 
 
-https://github.com/apache/cassandra[Apache Cassandra] eli10, Shane-Lester99, vioelsdm
+https://github.com/apache/cassandra[Apache Cassandra] eli10, Shane-Lester99, vioelsdm, gsvetleen
 
 https://github.com/JuliaLang/julia.git[Julia] msats5, emmacromeo, jch8ri

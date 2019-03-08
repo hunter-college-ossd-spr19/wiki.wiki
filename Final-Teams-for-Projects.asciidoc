@@ -7,6 +7,6 @@ https://github.com/freeCodeCamp/freeCodeCamp[freeCodeCamp]johncgenere, HasanAbdu
 https://github.com/nextcloud/server[Nextcloud Server] codesue, f0cus10, ejguzm19,  stonemoore2
 
 
-[Apache Cassandra](https://github.com/apache/cassandra) eli10, Shane-Lester99, vioelsdm
+https://github.com/apache/cassandra[Apache Cassandra] eli10, Shane-Lester99, vioelsdm
 
-[Julia](https://github.com/JuliaLang/julia.git) msats5, emmacromeo, jch8ri
+https://github.com/JuliaLang/julia.git[Julia] msats5, emmacromeo, jch8ri

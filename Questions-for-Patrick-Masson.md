@@ -4,7 +4,7 @@ Put the question you would like to ask Patrick in the left-hand column, and put 
 Read the other questions. If you vote in favor of a question that is already in the table, then increment its count.
 **Do not decrement any counts!**
 
-I started the table with a couple of questiona as an example.
+I started the table with a couple of questions as an example.
 
 |   Question                            |  Rank      |
 |:---|----:|

@@ -1,0 +1,12 @@
+There may not be enough time for Patrick to answer a question from everyone, so this table will be
+used to prioritize the questions.
+Put the question you would like to ask Patrick in the left-hand column, and put a 1 in the right hand column.
+Read the other questions. If you vote in favor of a question that is already in the table, then increment its count.
+**Do not decrement any counts!**
+
+I started the table with a couple of questiona as an example.
+
+|   Question                            |  Rank      |
+|:---|----:|
+| What made you move from your academic positions to your role as a leader in Open Source Software at OSI? 1 |
+| Do you have any advice for those of us who want to continue in open source software development but need to earn a living somehow? | 1 |

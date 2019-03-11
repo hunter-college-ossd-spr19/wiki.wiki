@@ -13,4 +13,4 @@ I started the table with a couple of questions as an example.
 | What does a day in the life of the Open Source Initiative General Manager look like? | 2 |
 | What are your thoughts on free software vs open source software (e.g. which is "better")? | 1 |
 | What OS projects are you currently excited about? | 1 |
-| What was the first OS project that caught your attention? | 2 |
+| What was the first OS project that caught your attention? | 1 |

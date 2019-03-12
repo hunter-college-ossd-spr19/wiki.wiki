@@ -10,7 +10,8 @@ I started the table with a couple of questions as an example.
 |:---|----:|
 | What made you move from your academic positions to your role as a leader in Open Source Software at OSI? | 2 |
 | Do you have any advice for those of us who want to continue in open source software development but need to earn a living somehow? | 5 |
-| What does a day in the life of the Open Source Initiative General Manager look like? | 2 |
+| What does a day in the life of the Open Source Initiative General Manager look like? | 3 |
 | What are your thoughts on free software vs open source software (e.g. which is "better")? | 1 |
 | What OS projects are you currently excited about? | 1 |
 | What was the first OS project that caught your attention? | 1 |
+|According to your previous work you have worked in various educational arenas. What can professors, throughout all majors, take from the Open Source community to prepare students for the work force? |1|

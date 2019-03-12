@@ -17,3 +17,4 @@ I started the table with a couple of questions as an example.
 | According to your previous work you have worked in various educational arenas. What can professors, throughout all majors, take from the Open Source community to prepare students for the workforce? |1|
 | Could you give an example of a successful business model that is based around open-source, besides RedHat or Mozilla | 1 | 
 | If I work for a company that only deals with proprietary software, what are steps I can take to help encourage the adoption of open source software/practices? | 1 |
+| What are some qualities that make a new contributor to open source successful ? What do projects looks for in a new contributor ? | 1 |

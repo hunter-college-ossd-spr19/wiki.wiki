@@ -12,7 +12,7 @@ I started the table with a couple of questions as an example.
 | Do you have any advice for those of us who want to continue in open source software development but need to earn a living somehow? | 7 |
 | What does a day in the life of the Open Source Initiative General Manager look like? | 3 |
 | What are your thoughts on free software vs open source software (e.g. which is "better")? | 2 |
-| What OS projects are you currently excited about? | 1 |
+| What OS projects are you currently excited about? | 2 |
 | What was the first OS project that caught your attention? | 1 |
 | According to your previous work you have worked in various educational arenas. What can professors, throughout all majors, take from the Open Source community to prepare students for the workforce? |1|
 | Could you give an example of a successful business model that is based around open-source, besides RedHat or Mozilla | 1 | 

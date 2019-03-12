@@ -9,7 +9,7 @@ I started the table with a couple of questions as an example.
 |   Question                            |  Rank      |
 |:---|----:|
 | What made you move from your academic positions to your role as a leader in Open Source Software at OSI? | 2 |
-| Do you have any advice for those of us who want to continue in open source software development but need to earn a living somehow? | 4 |
+| Do you have any advice for those of us who want to continue in open source software development but need to earn a living somehow? | 5 |
 | What does a day in the life of the Open Source Initiative General Manager look like? | 2 |
 | What are your thoughts on free software vs open source software (e.g. which is "better")? | 1 |
 | What OS projects are you currently excited about? | 1 |

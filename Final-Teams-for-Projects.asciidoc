@@ -2,11 +2,11 @@
 
 **OSNY-App-Team2(local)** mxmsunny, Undid-Iridium,  Chocolate-Spaghet, rramnauth11
 
-https://github.com/freeCodeCamp/freeCodeCamp [freeCodeCamp]johncgenere, HasanAbdullah31, daniesegarra36, nCarol595
+[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) johncgenere, HasanAbdullah31, daniesegarra36, nCarol595
 
-https://github.com/mozilla/voice-web [Common Voice, aka Voice Web ] codesue, f0cus10, ejguzm19
+[Common Voice, aka Voice Web ] (https://github.com/mozilla/voice-web)  codesue, f0cus10, ejguzm19
 
 
-https://github.com/apache/cassandra[Apache Cassandra] eli10, Shane-Lester99, vioelsdm, gsvetleen
+[Apache Cassandra](https://github.com/apache/cassandra) eli10, Shane-Lester99, vioelsdm, gsvetleen
 
-https://github.com/JuliaLang/julia.git[Julia] msats5, emmacromeo, jch8ri
+[Julia](https://github.com/JuliaLang/julia.git) msats5, emmacromeo, jch8ri

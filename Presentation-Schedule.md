@@ -1,0 +1,24 @@
+## Schedule of Project Presentations 
+Each project must be presented to the class at the end of the semester. 
+
+Everyone must participate, meaning each person must get up and speak about their contributions: what issue they chose to work on, why they chose it, what they accomplished (did it get accepted, if not why not) and their interaction with the maintainers/community of the project. This presentation is a component of your grade. (It is part of the 20% allocated to class participation, along with your blog posts and participating in our regular classes.)
+
+Presentations will take place on May 7, May 10, and May 14. A team must present as a whole on one of these dates, and each team member must speak.
+
+Below is a sign-up sheet. There is a row for each date. Put your team's name/project and list of team members in that row. If there are load imbalances for the dates, I will make the executive decision about rearranging them so that the presentations are evenly distributed.
+
+***
+
+__May 7:__  
+
+***
+
+
+__May 10:__
+
+
+***
+
+__May 14:__
+
+***

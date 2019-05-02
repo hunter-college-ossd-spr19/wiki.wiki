@@ -5,7 +5,9 @@ Everyone must participate, meaning each person must get up and speak about their
 
 Presentations will take place on May 7, May 10, and May 14. A team must present as a whole on one of these dates, and each team member must speak.
 
-Below is a sign-up sheet. There is a row for each date. Put your team's name/project and list of team members in that row. If there are load imbalances for the dates, I will make the executive decision about rearranging them so that the presentations are evenly distributed.
+Below is a sign-up sheet. There is a row for each date. Put your team's name/project and list of team members in that row. If there is a team on that line, put your team on the line below but above the horizontal rule.
+
+If there are load imbalances for the dates, I will make the executive decision about rearranging them so that the presentations are evenly distributed.
 
 ***
 

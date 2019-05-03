@@ -13,6 +13,8 @@ If there are load imbalances for the dates, I will make the executive decision a
 
 __May 7:__  
 
+Apache Cassandra - Eli/Shane/Roy/Svetleen
+
 ***
 
 

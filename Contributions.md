@@ -7,5 +7,6 @@ username : link, link, ..., link
 
 ### Individual Contributions
 
+Shane-Lester99 : https://github.com/apache/cassandra/pull/318
 
 

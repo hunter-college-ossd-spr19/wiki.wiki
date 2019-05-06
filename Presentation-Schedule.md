@@ -1,8 +1,8 @@
 ## Schedule of Project Presentations 
 Each project must be presented to the class at the end of the semester. 
 
-Everyone must participate, meaning each person must get up and speak about their contributions: what issue they chose to work on, why they chose it, what they accomplished (did it get accepted, if not why not) and their interaction with the maintainers/community of the project. This presentation is a component of your grade. (It is part of the 20% allocated to class participation, along with your blog posts and participating in our regular classes.)  **Presentations will be evaluated based on their thoroughness,**
-**their organization, the quality of the presentation itself including visual aids (slides etc), and their content. **
+Everyone must participate, meaning each person must get up and speak about their contributions: what issue they chose to work on, why they chose it, what they accomplished (did it get accepted, if not why not) and their interaction with the maintainers/community of the project. This presentation is a component of your grade. (It is part of the 20% allocated to class participation, along with your blog posts and participating in our regular classes.)  **Presentations will be evaluated based on their thoroughness,
+their organization, the quality of the presentation itself including visual aids (slides etc), and their content. **
 
 Presentations will take place on May 7, May 10, and May 14. A team must present as a whole on one of these dates, and each team member must speak.
 

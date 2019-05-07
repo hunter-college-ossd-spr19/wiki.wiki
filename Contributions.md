@@ -11,3 +11,5 @@ Shane-Lester99 : https://github.com/apache/cassandra/pull/318
 
 yizongk (as well as OpenSource-NY team) : https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+is%3Aclosed
 
+HasanAbdullah31 : https://github.com/freeCodeCamp/freeCodeCamp/pull/35976
+

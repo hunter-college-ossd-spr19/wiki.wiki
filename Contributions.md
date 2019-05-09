@@ -13,3 +13,4 @@ yizongk (as well as OpenSource-NY team) : https://github.com/opensource-ny/OpenS
 
 HasanAbdullah31 : https://github.com/freeCodeCamp/freeCodeCamp/pull/35976
 
+johncgenere: https://github.com/freeCodeCamp/freeCodeCamp/pull/35691, https://github.com/freeCodeCamp/freeCodeCamp/pull/35741, https://github.com/freeCodeCamp/freeCodeCamp/pull/36006

@@ -11,6 +11,11 @@ Shane-Lester99 : https://github.com/apache/cassandra/pull/318
 
 yizongk (as well as OpenSource-NY team) : https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+is%3Aclosed
 
+undid-iridium : https://github.com/opensource-ny/OpenSource-NY/pull/73, 
+https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/16,
+https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/13
+
+
 HasanAbdullah31 : https://github.com/freeCodeCamp/freeCodeCamp/pull/35976, https://github.com/freeCodeCamp/freeCodeCamp/pull/36009
 
 johncgenere : https://github.com/freeCodeCamp/freeCodeCamp/pull/35691, https://github.com/freeCodeCamp/freeCodeCamp/pull/35741, https://github.com/freeCodeCamp/freeCodeCamp/pull/36006

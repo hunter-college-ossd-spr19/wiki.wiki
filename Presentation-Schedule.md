@@ -30,5 +30,5 @@ __May 14:__
 
 Julia - Emma/Kamal/Michael
 
-Mozilla Common Voice - Sue/Eriberto/Ifty
+Mozilla Common Voice - Sue/Eriberto/Ifty ([see slides](https://docs.google.com/presentation/d/1nqTk8uwHgb971LoS0Op1y3e_M-DW2sd_eGA6NAJDaAk/edit?usp=sharing))
 ***

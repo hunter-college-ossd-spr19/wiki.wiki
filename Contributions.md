@@ -34,13 +34,14 @@ https://github.com/opensource-ny/OpenSource-NY/pull/47, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/10, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/14, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/15, <br>
-https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?q=mentions%3Amxmsunny+is%3Aclosed<br>
+https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?q=mentions%3Amxmsunny+is%3Aclosed <br>
 
 gutierrezjdr : <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?q=is%3Apr+reviewed-by%3AGutierrezjdr+is%3Aclosed, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?q=is%3Apr+author%3AGutierrezjdr+review%3Anone+is%3Aopen, <br>
 https://github.com/opensource-ny/OpenSource-NY/issues/created_by/Gutierrezjdr, https://github.com/opensource-ny/OpenSource-NY/issues?q=is%3Aissue+author%3AGutierrezjdr+is%3Aclosed,  <br>
-https://github.com/opensource-ny/OpenSource-NY/pulls/Gutierrezjdr, https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+author%3AGutierrezjdr+is%3Aclosed <br>
+https://github.com/opensource-ny/OpenSource-NY/pulls/Gutierrezjdr, <br> 
+https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+author%3AGutierrezjdr+is%3Aclosed <br>
 
 codesue : <br> https://github.com/WordPress/gutenberg/pull/15616, <br>
 https://github.com/GSA/code-gov-style/pull/73, <br>

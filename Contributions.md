@@ -42,7 +42,8 @@ https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?q=is%3Apr+autho
 https://github.com/opensource-ny/OpenSource-NY/issues/created_by/Gutierrezjdr, https://github.com/opensource-ny/OpenSource-NY/issues?q=is%3Aissue+author%3AGutierrezjdr+is%3Aclosed,  <br>
 https://github.com/opensource-ny/OpenSource-NY/pulls/Gutierrezjdr, https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+author%3AGutierrezjdr+is%3Aclosed <br>
 
-codesue : <br> https://github.com/GSA/code-gov-style/pull/73, <br>
+codesue : <br> https://github.com/WordPress/gutenberg/pull/15616, <br>
+https://github.com/GSA/code-gov-style/pull/73, <br>
 https://github.com/hunteracm/hunteracm.github.io/commits?author=codesue,  <br>
 https://www.eventbrite.com/e/build-your-first-website-registration-59280394255#, <br>
 https://www.eventbrite.com/e/career-chat-with-ross-dakin-tickets-59966845449#, <br>

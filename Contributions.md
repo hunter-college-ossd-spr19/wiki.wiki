@@ -20,8 +20,13 @@ https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/13 <br>
 
 
 HasanAbdullah31 : <br>
-https://github.com/freeCodeCamp/freeCodeCamp/pull/35976, <br>
-https://github.com/freeCodeCamp/freeCodeCamp/pull/36009 <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36011, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36012, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36013, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36014, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36015, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36016, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36017 <br>
 
 johncgenere : <br> https://github.com/freeCodeCamp/freeCodeCamp/pull/35691, <br>
 https://github.com/freeCodeCamp/freeCodeCamp/pull/35741, <br>

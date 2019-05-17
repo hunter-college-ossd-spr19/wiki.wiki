@@ -54,3 +54,8 @@ https://github.com/hunteracm/hunteracm.github.io/commits?author=codesue,  <br>
 https://www.eventbrite.com/e/build-your-first-website-registration-59280394255#, <br>
 https://www.eventbrite.com/e/career-chat-with-ross-dakin-tickets-59966845449#, <br>
 https://www.eventbrite.com/e/cuny-tech-at-codecademy-tickets-59247207994# <br>
+
+nCarol595: <br> https://github.com/freeCodeCamp/freeCodeCamp/pull/35702, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/35845, <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/36010, <br>
+

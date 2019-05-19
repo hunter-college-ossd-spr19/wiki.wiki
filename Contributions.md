@@ -36,6 +36,7 @@ mxmsunny : <br> https://github.com/opensource-ny/OpenSource-NY/pull/1, <br>
 https://github.com/opensource-ny/OpenSource-NY/pull/33, <br>
 https://github.com/opensource-ny/OpenSource-NY/pull/42, <br>
 https://github.com/opensource-ny/OpenSource-NY/pull/47, <br>
+https://github.com/opensource-ny/OpenSource-NY/pull/80, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/10, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/14, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/15, <br>

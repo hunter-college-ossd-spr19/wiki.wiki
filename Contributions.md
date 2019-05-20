@@ -74,6 +74,7 @@ https://github.com/freeCodeCamp/freeCodeCamp/pull/36010, <br>
 
 msats5: <br>
 https://github.com/JuliaLang/julia/pull/32006, <br>
+https://github.com/shogun-toolbox/shogun/pull/4535, <br>
 https://github.com/UCIDataScienceInitiative/IntroToJulia/pull/47 <br>
 
 jch8ri: <br>

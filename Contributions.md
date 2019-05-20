@@ -10,6 +10,11 @@ username : <br> link, <br> link, ..., <br> link
 Shane-Lester99 : <br>
 https://github.com/apache/cassandra/pull/318
 
+Eli10 : <br>
+https://github.com/apache/cassandra/pull/315
+https://github.com/apache/cassandra/pull/316
+https://github.com/apache/cassandra/pull/317
+
 yizongk (as well as OpenSource-NY team) : <br>
 https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+is%3Aclosed
 

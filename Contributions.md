@@ -18,6 +18,13 @@ https://github.com/apache/cassandra/pull/317
 yizongk (as well as OpenSource-NY team) : <br>
 https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+is%3Aclosed
 
+Chocolate-Spaghet (as well as OSNY team) : <br>
+https://github.com/opensource-ny/OpenSource-NY/pulls?q=is%3Apr+is%3Aclosed (Review) <br>
+https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pulls?utf8=✓&q=is%3Apr+is%3Aclosed (Review) <br>
+https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/12 <br>
+OSNY Logo <br>
+OSNY Progress Presentation <br>
+
 undid-iridium : <br>
 https://github.com/opensource-ny/OpenSource-NY/pull/73, <br>
 https://github.com/hunter-college-ossd-spr19/OpenSource-NY/pull/16, <br>

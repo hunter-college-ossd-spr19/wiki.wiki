@@ -60,3 +60,7 @@ nCarol595: <br> https://github.com/freeCodeCamp/freeCodeCamp/pull/35702, <br>
 https://github.com/freeCodeCamp/freeCodeCamp/pull/35845, <br>
 https://github.com/freeCodeCamp/freeCodeCamp/pull/36010, <br>
 
+msats5: <br>
+https://github.com/JuliaLang/julia/pull/32006, <br>
+https://github.com/UCIDataScienceInitiative/IntroToJulia/pull/47 <br>
+

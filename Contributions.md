@@ -11,8 +11,8 @@ Shane-Lester99 : <br>
 https://github.com/apache/cassandra/pull/318
 
 Eli10 : <br>
-https://github.com/apache/cassandra/pull/315
-https://github.com/apache/cassandra/pull/316
+https://github.com/apache/cassandra/pull/315 <br>
+https://github.com/apache/cassandra/pull/316 <br>
 https://github.com/apache/cassandra/pull/317
 
 yizongk (as well as OpenSource-NY team) : <br>

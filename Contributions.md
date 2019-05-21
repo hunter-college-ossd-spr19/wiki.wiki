@@ -79,3 +79,7 @@ https://github.com/UCIDataScienceInitiative/IntroToJulia/pull/47 <br>
 
 jch8ri: <br>
 https://github.com/JuliaLang/julia/pull/31979 <br>
+
+DanieSegarra36: <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/35871 <br>
+https://github.com/freeCodeCamp/freeCodeCamp/pull/35974
